@@ -1,0 +1,115 @@
+deck:
+  title: Smart Manufacturing Overview
+
+  slides:
+
+    # ---------------------------------------------------
+    # SLIDE 1 — CONCEPT BOXES
+    # ---------------------------------------------------
+    - id: sm_intro
+      title: What is Smart Manufacturing?
+      subtitle: A structured approach to digital industrial operations
+      layout: concept_boxes
+
+      boxes:
+        - title: Connectivity
+          text:
+            - Machines connected via industrial IoT
+            - Real-time data collection
+            - Edge + cloud integration
+
+        - title: Automation
+          text:
+            - Automated workflows
+            - Reduced manual intervention
+            - Standardized execution
+
+        - title: Intelligence
+          text:
+            - Predictive maintenance
+            - Process optimization
+            - Data-driven decisions
+
+      bottom_note: Smart manufacturing integrates connectivity, automation and intelligence into a unified operational system.
+
+
+    # ---------------------------------------------------
+    # SLIDE 2 — PROCESS STEPS
+    # ---------------------------------------------------
+    - id: sm_process
+      title: Our Implementation Process
+      subtitle: From assessment to measurable impact
+      layout: process_steps
+
+      steps:
+        - title: Assessment
+          text:
+            - Evaluate current production systems
+            - Identify inefficiencies and risks
+            - Define transformation objectives
+
+        - title: Architecture Design
+          text:
+            - Design system integration blueprint
+            - Select automation technologies
+            - Define KPIs and success metrics
+
+        - title: Deployment
+          text:
+            - Implement automation layers
+            - Integrate monitoring dashboards
+            - Train operational teams
+
+        - title: Optimization
+          text:
+            - Analyze performance data
+            - Refine processes
+            - Scale successful improvements
+
+    - id: mckinsey_7s
+      title: McKinsey 7S Framework
+      subtitle: Internal alignment model
+      layout: framework_list
+
+      items:
+        - title: Strategy
+          color: { red: 1.0, green: 0.65, blue: 0.0 }
+          icon_url: "https://drive.google.com/uc?export=view&id=1pJpJ20nA0NWht6bwM7o3KrYpRcBwC3zW"
+          text:
+            - Defines competitive positioning
+            - Long-term direction
+
+        - title: Structure
+          color: { red: 0.9, green: 0.2, blue: 0.3 }
+          icon_url: "https://drive.google.com/uc?export=view&id=1qXLBto1UUaqwWaW0yRXs6eyAQAFiBB5j"
+          text:
+            - Organizational hierarchy
+            - Reporting lines
+
+        - title: Systems
+          color: { red: 0.1, green: 0.6, blue: 0.5 }
+          icon: icons/systems.png
+          text:
+            - Processes and workflows
+            - Information systems
+
+        - title: Systems
+          color: { red: 0.1, green: 0.6, blue: 0.5 }
+          icon: icons/systems.png
+          text:
+            - Processes and workflows
+            - Information systems
+
+        - title: Systems
+          color: { red: 0.1, green: 0.6, blue: 0.5 }
+          icon: icons/systems.png
+          text:
+            - Processes and workflows
+            - Information systems
+
+        - title: Systems
+          color: { red: 0.1, green: 0.6, blue: 0.5 }
+          icon: icons/systems.png
+          text:
+            - Processes and workflows
+            - Information systems
